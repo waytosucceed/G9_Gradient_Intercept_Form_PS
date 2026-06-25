@@ -1,0 +1,466 @@
+{
+  "heading": "G9_Gradient-Intercept Form",
+  "topics": [
+    {
+      "heading": "Gradient-Intercept Form",
+      "questions": [
+  
+  {
+    "questionNo": 1,
+    "question": [
+      "The gradient-intercept form of a straight line is<br> y = mx + c.<br> If a straight line has a gradient of 5 and a y-intercept at (0, -3), what is its mathematical rule?",
+      "<br>The rule is y = ______x - ______."
+    ],
+    "input": ["", ""],
+    "answer": ["5", "3"]
+  },
+  {
+  "questionNo": 2,
+  "question": [
+    "State the rule in gradient-intercept form for a line that has a gradient of -",
+    {
+      "fraction": {
+        "whole": "",
+        "numerator": "1",
+        "denominator": "3"
+      }
+    },
+    " and a y-intercept of (0, 7)."
+  ],
+  "options": [
+    [
+      "y = 7x - ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "1",
+          "denominator": "3"
+        }
+      }
+    ],
+    [
+      "y = -",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "1",
+          "denominator": "3"
+        }
+      },
+      "x + 7"
+    ],
+    [
+      "y = ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "1",
+          "denominator": "3"
+        }
+      },
+      "x - 7"
+    ],
+    "y = -3x + 7"
+  ],
+  "answer": 1
+},
+  {
+    "questionNo": 3,
+    "question": [
+      "We can find any coordinate on a line by substituting a value into its rule. For the rule y = 4x - 6, find the exact value of y when x = -3.",
+      "<br>When x = -3, the value is y = ______."
+    ],
+    "input": [""],
+    "answer": ["-18"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "For the linear rule y = -3x + 12, evaluate the equation to find the corresponding y-value when x = -5."
+    ],
+    "options": [
+      "3",
+      "-3",
+      "27",
+      "-27"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Sometimes an equation is not written in y = mx + c form. Rearrange the equation y - 5x = 15 to make y the independent subject."
+    ],
+    "options": [
+      "y = -5x + 15",
+      "y = 5x + 15",
+      "y = 15x - 5",
+      "y = 5x - 15"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Rearrange the equation 4y + 8x = 24 into the proper gradient-intercept form (y = mx + c).",
+      "<br>The rearranged equation is y = ______x + ______."
+    ],
+    "input": ["", ""],
+    "answer": ["-2", "6"]
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Identify the gradient (m) and the y-intercept (c) of the straight line defined by the equation y = -6x + 9."
+    ],
+    "options": [
+      "m = 9, c = -6",
+      "m = 6, c = 9",
+      "m = -6, c = 9",
+      "m = -6, c = -9"
+    ],
+    "answer": 2
+  },
+ {
+  "questionNo": 8,
+  "question": [
+    "What is the exact y-intercept coordinate for the linear rule <br>y = ",
+    {
+      "fraction": {
+        "whole": "",
+        "numerator": "2",
+        "denominator": "5"
+      }
+    },
+    "x - 8?",
+    "<br>The y-intercept is at (0, ______)."
+  ],
+  "input": [""],
+  "answer": ["-8"]
+},
+  {
+    "questionNo": 9,
+    "question": [
+      "Two straight lines are perfectly parallel to one another if they share the exact same steepness. Which of the following equations represents a line parallel to y = 3x - 6?"
+    ],
+    "options": [
+      "y = -3x - 6",
+      [
+        "y = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "1",
+            "denominator": "3"
+          }
+        },
+        "x + 4"
+      ],
+      "y = 3x + 4",
+      [
+        "y = -",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "1",
+            "denominator": "3"
+          }
+        },
+        "x - 6"
+      ]
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "A linear equation is given in general form as 3x - 7y = 14. By rearranging this into gradient-intercept form, determine the gradient of the line."
+    ],
+    "options": [
+      "3",
+      [
+        "-",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "3",
+            "denominator": "7"
+          }
+        }
+      ],
+      [
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "3",
+            "denominator": "7"
+          }
+        }
+      ],
+      [
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "7",
+            "denominator": "3"
+          }
+        }
+      ]
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Find the numerical gradient of the straight line defined by the equation x + 3y = 12.",
+      "<br>The gradient is ___dropdown___",{
+        "fraction": {
+          "whole": "",
+          "numerator": "______",
+          "denominator": "______"
+        }
+      }
+    ],
+    "dropdown": [["-","+"]],
+    "input": ["","",""],
+    "answer": ["-","1","3"]
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Which of the following linear equations will perfectly cross through the origin (0, 0) of the Cartesian plane?"
+    ],
+    "options": [
+      "y = 5x + 2",
+      "y = 5x - 2",
+      "y = 5x",
+      "y = x + 5"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "A set of five different linear equations are graphed on the same Cartesian plane:<br> y = 4x + 2, y = 4x + 5, y = 4x - 1, y = 4x - 3, and y = 4x.<br> What physical relationship do these lines have with one another?"
+    ],
+    "options": [
+      "They all intersect at the exact same point.",
+      "They form a family of perfectly parallel lines.",
+      "They all pass through the origin.",
+      "They all share the same x-intercept."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "A straight line has a gradient of 5 and a y-intercept of 2. Calculate the exact value of y when x = 3.",
+      "<br>The value of y is ______."
+    ],
+    "input": [""],
+    "answer": ["17"]
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "The linear equation y = ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "3",
+          "denominator": "4"
+        }
+      },
+      "x - 5 is in gradient-intercept form. Which of the following represents the exact same line written in general form (ax + by = d)?"
+    ],
+    "options": [
+      "3x - 4y = 5",
+      "3x + 4y = 20",
+      "3x - 4y = 20",
+      "4x - 3y = 20"
+    ],
+    "answer": 2
+  }
+,
+
+  {
+    "questionNo": 16,
+    "question": [
+      "A straight line is defined by the incomplete rule <br>y = -x + c.<br> If we know for a fact that the line passes through the coordinate point (6, 3), what must be the numerical value of c?",
+      "<br>The value of c is ______."
+    ],
+    "input": [""],
+    "answer": ["9"]
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Finding the x-intercept is crucial for sketching. Use the gradient-intercept equation y = 5x - 20 to calculate the exact coordinate of the x-intercept."
+    ],
+    "options": [
+      "(0, -20)",
+      "(-4, 0)",
+      "(4, 0)",
+      "(5, 0)"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "When sketching the graph of y = ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "3",
+          "denominator": "7"
+        }
+      },
+      "x - 2 using the gradient-intercept method, you first plot the y-intercept at (0, -2). Using the gradient, how many units must you move to plot the very next clean point?"
+    ],
+    "options": [
+      "Move right 3 units, move up 7 units.",
+      "Move right 7 units, move up 3 units.",
+      "Move left 7 units, move down 3 units.",
+      "Move right 1 unit, move up 3.5 units."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "An electrician charges a fixed call-out fee of $60 just to arrive at your house, and then charges a rate of $90 for every hour of work. Which linear equation models the total Cost (C) based on the hours (h) worked?"
+    ],
+    "options": [
+      "C = 60h + 90",
+      "C = 90h - 60",
+      "C = 150h",
+      "C = 90h + 60"
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "Compare the two linear equations:<br> y = 4x - 3 and 8x - 2y = 6.<br> What is the geometrical relationship between these two lines when plotted?"
+    ],
+    "options": [
+      "They are parallel lines.",
+      "They are perpendicular lines.",
+      "They are the exact same overlapping line.",
+      "They intersect at exactly one point."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 21,
+    "question": [
+      "Three distinct straight lines are drawn on a coordinate grid.<br>Line A goes upwards from left to right and crosses the vertical axis above the origin.<br>Line B goes downwards from left to right and crosses the vertical axis above the origin.<br>Line C goes upwards from left to right and crosses the vertical axis below the origin.<br>Which of the following linear rules belongs to Line B?"
+    ],
+    "options": [
+      "y = 4x + 5",
+      "y = -4x - 5",
+      "y = 4x - 5",
+      "y = -4x + 5"
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 22,
+    "question": [
+      "Two lines, Line P and Line Q, both have a y-intercept of (0, 6). However, Line P has a gradient of ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "1",
+          "denominator": "3"
+        }
+      },
+      ", while Line Q has a gradient of 5. If both are graphed on the same axes, what is the visual difference?"
+    ],
+    "options": [
+      "Line P is steeper than Line Q.",
+      "Line Q is steeper than Line P.",
+      "Line Q slopes downwards, but Line P slopes upwards.",
+      "They do not intersect at the y-axis."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": [
+      "A straight line is drawn on a coordinate grid. You can clearly see it crosses the vertical y-axis exactly at (0, 4). Another clear point on the line is (3, 19). By finding the gradient and y-intercept, write the equation of the line.",
+      "<br>The equation is y = ______x + ______."
+    ],
+    "input": ["", ""],
+    "answer": ["5", "4"]
+  },
+  {
+    "questionNo": 24,
+    "question": [
+      "A line passes perfectly through its x-intercept at (-3, 0) and its y-intercept at (0, -12). What is the equation of this line in gradient-intercept form?"
+    ],
+    "options": [
+      "y = 4x - 12",
+      "y = -4x - 12",
+      "y = 4x - 3",
+      "y = -4x - 3"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 25,
+    "question": [
+      "A student looks at the linear rule y = 3(x + 4) and confidently states that the y-intercept is at (0, 4). Why is this student mathematically incorrect?"
+    ],
+    "options": [
+      "The y-intercept is always 0.",
+      "The rule must be expanded first; the true y-intercept is 12.",
+      "The rule must be expanded first; the true y-intercept is 3.",
+      "The number 4 represents the gradient, not the intercept."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 26,
+    "question": [
+      "Convert the general form equation<br> 3x - 4y + 24 = 0 into the proper gradient-intercept form, and determine the exact gradient.",
+      "<br>The gradient is ______."
+    ],
+    "input": [""],
+    "answer": ["0.75"]
+  },
+  {
+    "questionNo": 27,
+    "question": [
+      "A horizontal line crosses the y-axis at (0, 9). If we force this line's rule to be written in the strict gradient-intercept format (y = mx + c), what are the exact values of m and c?"
+    ],
+    "options": [
+      "m = 9, c = 0",
+      "m = undefined, c = 9",
+      "m = 0, c = 9",
+      "m = 1, c = 9"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 28,
+    "question": [
+      "A graph representing a mechanic's service fee shows Cost (y) on the vertical axis and Hours Worked (x) on the horizontal axis. The line intersects the y-axis at 80 and passes through the point (4, 280). What is the rule for this graph in gradient-intercept form?"
+    ],
+    "options": [
+      "y = 50x + 80",
+      "y = 80x + 50",
+      "y = 50x + 280",
+      "y = 70x + 80"
+    ],
+    "answer": 0
+  }
+
+
+]
+
+
+    }
+  ]
+}
